@@ -14,6 +14,6 @@ input, textarea, button { color:var(--text-primary); font-family:var(--font-fami
 textarea { resize:none; }
 label { display:flex; align-items:center; }
 
-button { cursor:pointer; }
+button { cursor:var(--cursor-button); }
 
 :disabled { opacity:var(--opacity-disabled); cursor:var(--cursor-disabled); }

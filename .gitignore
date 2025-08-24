@@ -27,7 +27,7 @@ dist-ssr
 # env files (can opt-in for committing if needed)
 #.env*
 
-# Editor directories and files
+# editor directories and files
 .vscode/*
 !.vscode/extensions.json
 .idea
@@ -38,7 +38,18 @@ dist-ssr
 *.sln
 *.sw?
 
+# packages
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
 # vercel
 #.vercel
 
+# other
 #notes.txt

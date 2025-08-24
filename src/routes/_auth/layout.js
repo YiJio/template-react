@@ -1,8 +1,10 @@
 // packages
 import React from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
+// css
+import './index.css';
 
-const AuthLayout = () => {
+export const AuthLayout = () => {
 
 	return (
 		<div>
@@ -10,5 +12,3 @@ const AuthLayout = () => {
 		</div>
 	);
 }
-
-export default AuthLayout;

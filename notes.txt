@@ -20,3 +20,9 @@ NOTES TO MYSELF FOR PROJECTS
 - Each component must be in their own FOLDER with `styles.css`!!!
 
 - After first commit to GitHub, add a LICENSE if possible and git pull on local.
+
+-----------
+CONVENTIONS
+-----------
+css - bem convention
+
