@@ -1,19 +1,10 @@
 NOTES TO MYSELF FOR PROJECTS
 
-- EDIT THE PACKAGE.JSON FILE FIRST BEFORE RUNNING `npm init` AND `npm i`!!!
+- EDIT THE PACKAGE.JSON FILE FIRST BEFORE RUNNING `npm i`!!!
 
-- Remove utility packages `date-fns` (along with DateUtil) or `chromajs` (along with ColorUtil).
-
-- Can remove any util in the utils directory if not needed.
+- Delete what you don't need (see "Trimming Checklist" in README.md).
 
 - Uncomment from .gitignore.
-
-- UPDATE react, react-router-dom, react-dom, etc. libaries to latest version if necessary.
--- npm i <package>@latest
-
-- Delete `vercel.json` if NOT NEEDED.
-
-- Remove contexts/providers/stores/atoms directories if not using them for specific state management.
 
 - Fill out the fonts.css, root.css, theme.css.
 
@@ -25,4 +16,3 @@ NOTES TO MYSELF FOR PROJECTS
 CONVENTIONS
 -----------
 css - bem convention
-

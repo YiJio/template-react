@@ -1,1 +1,1 @@
-/* only components used by this route ONLY */
+export * from './auth-form';

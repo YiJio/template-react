@@ -1,8 +1,9 @@
+// packages
 import { create } from 'zustand';
 
 export const useUserStore = create((set) => ({
 	name: '',
-	setName: (newName) => set((state) => ({ name: newName })),
+	setName: (newName) => set({ name: newName }),
 }));
 
 /*

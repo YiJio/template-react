@@ -5,3 +5,7 @@
 /* ------------------------------------ */
 /*   DEFAULT                            */
 /* ------------------------------------ */
+.auth { display:flex; justify-content:center; padding:var(--spacing-8); }
+.auth__form { display:flex; flex-direction:column; gap:var(--spacing-3); }
+.auth__form label { gap:var(--spacing-2); justify-content:space-between; }
+.auth__form input { border:1px solid currentColor; padding:var(--spacing-1); }
