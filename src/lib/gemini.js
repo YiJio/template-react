@@ -1,19 +1,12 @@
+// PROTOTYPES ONLY: a VITE_ key is visible to anyone who opens the site.
+// for real projects call Gemini from a backend or a cloud function
 // packages
-import { GoogleGenerativeAI, HarmBlockThreshold, HarmCategory } from '@google/generative-ai';
+import { GoogleGenAI } from '@google/genai';
 
-const safetySettings = [{
-	category: HarmCategory.HARM_CATEGORY_HARASSMENT,
-	threshold: HarmBlockThreshold.BLOCK_LOW_AND_ABOVE,
-}, {
-	category: HarmCategory.HARM_CATEGORY_HATE_SPEECH,
-	threshold: HarmBlockThreshold.BLOCK_LOW_AND_ABOVE,
-}];
+const MODEL = import.meta.env.VITE_GEMINI_MODEL || 'gemini-flash-latest';
 
-const genAI = new GoogleGenerativeAI(import.meta.env.VITE_GEMINI_PUBLIC_KEY);
-const model = genAI.getGenerativeModel({ model: 'gemini-1.5-flash', safetySettings: safetySettings });
-
-/*const prompt = 'Write a story about a magic backpack.';
-const result = await model.generateContent(prompt);
-console.log(result.response.text());*/
-
-export default model;
+export async function generateText(prompt) {
+	const client = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY });
+	const response = await client.models.generateContent({ model: MODEL, contents: prompt });
+	return response.text;
+}
